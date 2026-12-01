@@ -130,6 +130,21 @@
     .scholarship-info h3 {
         font-size: 21px;
     }
+
+    .feature-box,
+    .feature-box.reverse {
+        flex-direction: column;
+    }
+
+    .feature-box .feature-image {
+        width: 100%;
+        height: auto;
+    }
+
+    .feature-box .feature-text {
+        width: 100%;
+        box-sizing: border-box;
+    }
 }
 
 @keyframes interest-bounce {
