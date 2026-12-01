@@ -1,0 +1,151 @@
+.greg-logo {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.feature-box.reverse {
+    flex-direction: row-reverse;
+}
+
+.feature-button {
+    display: inline-block;
+    background-color: white;
+    color: #A41F35;
+    padding: 16px 34px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 1.25rem;
+    text-decoration: none;
+    margin-top: 20px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+    animation: interest-bounce 2s ease-in-out infinite;
+}
+
+/* Scholarship Information & Eligibility */
+
+.scholarship-info {
+    padding: 30px;
+}
+
+.scholarship-info .feature-text {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+/* Main Heading */
+.scholarship-info h2 {
+    display: table;
+    max-width: 100%;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+/* Information Paragraphs */
+.scholarship-info p {
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: left;
+    margin-bottom: 22px;
+}
+
+/* Eligibility Heading */
+.scholarship-info h3 {
+    font-size: 24px;
+    font-weight: 800;
+    text-align: left;
+    margin: 35px 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Eligibility List */
+.scholarship-info ul {
+    list-style-type: disc;
+    list-style-position: outside;
+    padding-left: 30px;
+    margin: 0 0 25px;
+    text-align: left;
+}
+
+.scholarship-info li {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 14px;
+    padding-left: 5px;
+    text-align: left;
+}
+
+.scholarship-info li::marker {
+    color: white;
+}
+
+/* Scholarship Information Links */
+
+.scholarship-info a {
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: rgba(255, 255, 255, 0.6);
+    text-underline-offset: 4px;
+    transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.scholarship-info a:visited {
+    color: #ffffff;
+}
+
+.scholarship-info a:hover {
+    color: #ffd6df;
+    text-decoration-color: #ffd6df;
+}
+
+.scholarship-info a:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 4px;
+    border-radius: 2px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .scholarship-info {
+        padding: 15px;
+    }
+
+    .scholarship-info .feature-text {
+        padding: 15px;
+    }
+
+    .scholarship-info p,
+    .scholarship-info li {
+        font-size: 16px;
+    }
+
+    .scholarship-info h3 {
+        font-size: 21px;
+    }
+}
+
+@keyframes interest-bounce {
+    0%, 80%, 100% {
+        transform: translateY(0);
+    }
+
+    85% {
+        transform: translateY(-8px);
+    }
+
+    90% {
+        transform: translateY(0);
+    }
+
+    95% {
+        transform: translateY(-4px);
+    }
+}
