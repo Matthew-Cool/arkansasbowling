@@ -112,6 +112,29 @@
     border-radius: 2px;
 }
 
+/* Greg O'Neal Photo Gallery */
+
+.greg-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.greg-gallery-image {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 16px;
+}
+
+.greg-gallery-image-top {
+    object-position: center 15%;
+}
+
 /* Mobile */
 @media (max-width: 768px) {
     .scholarship-info {
@@ -144,6 +167,17 @@
     .feature-box .feature-text {
         width: 100%;
         box-sizing: border-box;
+    }
+
+    .greg-gallery {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .greg-gallery-image {
+        height: auto;
+        max-height: 450px;
+        object-fit: contain;
     }
 }
 
